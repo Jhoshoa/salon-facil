@@ -40,3 +40,6 @@ reports/
 
 # Personal Claude Code permissions, specific to each machine.
 .claude/settings.local.json
+
+# Fotos de los locales demo (generadas con IA, ver backend/prisma/seed-data/demo-venues.ts)
+frontend/public/demo/

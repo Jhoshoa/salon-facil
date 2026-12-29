@@ -1,0 +1,13 @@
+{
+  "name": "mievento-promo",
+  "private": true,
+  "type": "module",
+  "description": "Videos 9:16 de la app real para TikTok, Reels y Shorts. Solo contra el entorno local.",
+  "scripts": {
+    "record": "node record.mjs",
+    "explore": "node explore.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.60.0"
+  }
+}

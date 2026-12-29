@@ -1,0 +1,94 @@
+{
+  "_doc": "Un video por publico. Cada entrada tiene el recorrido de la app (record.mjs), las dos tomas de Higgsfield con su texto encima (gancho y cierre) y la tarjeta final (assemble.py). Los prompts van en ingles porque los modelos los siguen mejor. Ninguna toma muestra la pantalla del celular de cerca (la IA inventa la interfaz), ni texto, ni marcas: la app real la pone la grabacion.",
+  "_shot_defaults": {
+    "model": "magi_2",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "resolution": "1080p",
+    "generate_audio": false,
+    "style": "Vertical 9:16, realistic documentary look, natural light, shallow depth of field, handheld but steady, no text, no logos, no readable brand names, no close-up of any phone screen."
+  },
+  "audiences": {
+    "quinceanera": {
+      "label": "Quinceañera",
+      "flow": "cliente",
+      "app": {
+        "intro": ["Quinceañera", "Todos los salones,<br>en tu <em>celular</em>", "Cholets, jardines y salones de todo Bolivia."],
+        "query": "El Alto",
+        "guests": 300,
+        "venue": "Salón Cóndor de Cristal",
+        "eventType": "Quinceañera",
+        "items": ["Decoracion quinceanera", "Sonido profesional con DJ"],
+        "searchCaption": ["Buscar", "Zona, fecha<br>e <em>invitados</em>", "Solo te muestra los salones libres ese día."],
+        "resultsCaption": ["Comparar", "Precio y capacidad<br>a la <em>vista</em>", "Sin llamar a cada uno para preguntar."],
+        "detailCaption": ["El salón", "Fotos, reseñas<br>y <em>precio</em>", "Todo antes de ir a visitarlo."],
+        "itemsCaption": ["Extras", "Suma decoración<br>y <em>sonido</em>", "El mismo salón te los ofrece."],
+        "requestCaption": ["Reservar", "Pide tu fecha<br>en un <em>minuto</em>", "Con el total calculado al instante."],
+        "doneCaption": ["Listo", "El salón te<br><em>confirma</em>", "Y pagas el anticipo desde la app."]
+      },
+      "shots": {
+        "hook": {
+          "prompt": "Inside a modest family living room in El Alto, Bolivia, with a window showing red-brick houses and the snow-capped Illimani mountain far away. A Bolivian mother in her forties wearing a traditional pollera skirt and a woven shawl sits at a table covered with handwritten price notes and a worn paper notebook, tired and frustrated, holding a phone to her ear and waiting, while her teenage daughter beside her sighs with her chin on her hands. Warm afternoon light, slow push-in.",
+          "caption": ["Quinceañera", "¿Otra semana<br>buscando <em>salón</em><br>para los XV?", ""]
+        },
+        "payoff": {
+          "prompt": "Same modest family living room in El Alto, Bolivia, at golden hour. The same Bolivian mother in a pollera skirt and woven shawl and her teenage daughter now smile and hug, relieved and excited, the daughter holding a smartphone at chest height with the screen facing her. Warm light, gentle slow motion.",
+          "caption": ["Quinceañera", "Salón elegido,<br>fecha <em>pedida</em>", ""]
+        }
+      },
+      "outro": { "title": "Para tus<br><em>quince años</em>", "offer": "Busca y reserva gratis", "fine": "Salones de todo Bolivia" }
+    },
+    "boda-santa-cruz": {
+      "label": "Boda en Santa Cruz",
+      "flow": "cliente",
+      "app": {
+        "intro": ["Bodas", "Tu boda en un<br><em>jardín tropical</em>", "Jardines, quintas y salones de Santa Cruz."],
+        "query": "Urubó",
+        "guests": 200,
+        "venue": "Palmeras del Urubó",
+        "eventType": "Boda",
+        "items": ["Arco de flores naturales", "Mesa de postres y torta"],
+        "searchCaption": ["Buscar", "Zona, fecha<br>e <em>invitados</em>", "Solo te muestra los jardines libres ese día."],
+        "resultsCaption": ["Comparar", "Precio y capacidad<br>a la <em>vista</em>", "Sin escribir a diez lugares."],
+        "detailCaption": ["El jardín", "Fotos, reseñas<br>y <em>precio</em>", "Todo antes de ir a visitarlo."],
+        "itemsCaption": ["Extras", "Arco de flores<br>y <em>torta</em>", "Lo agregas a la misma reserva."],
+        "requestCaption": ["Reservar", "Pide tu fecha<br>en un <em>minuto</em>", "Con el total calculado al instante."],
+        "doneCaption": ["Listo", "El jardín te<br><em>confirma</em>", "Y pagas el anticipo desde la app."]
+      },
+      "shots": {
+        "hook": {
+          "prompt": "Bright apartment in Santa Cruz de la Sierra, Bolivia, with tropical plants and a slowly turning ceiling fan. A young engaged Bolivian couple in light summer clothes sits on a sofa surrounded by wedding magazines and handwritten lists, the woman looking at her phone with a worried face, the man rubbing his forehead, overwhelmed. Warm humid afternoon light, slow dolly-in.",
+          "caption": ["Bodas", "¿La boda soñada<br>y aún <em>sin jardín</em>?", ""]
+        },
+        "payoff": {
+          "prompt": "Golden hour at an elegant tropical garden event venue in Santa Cruz, Bolivia, with royal palm trees, string lights and round tables with white flowers. The same young couple walks hand in hand on the lawn, smiling and relieved, the woman holding a smartphone at chest height with the screen facing her. Gentle slow motion.",
+          "caption": ["Bodas", "El jardín,<br><em>reservado</em>", ""]
+        }
+      },
+      "outro": { "title": "Para tu<br><em>boda</em>", "offer": "Busca y reserva gratis", "fine": "Jardines y salones de todo Bolivia" }
+    },
+    "propietario": {
+      "label": "Dueños de salones",
+      "flow": "propietario",
+      "app": {
+        "intro": ["Dueños de salones", "Tu salón,<br>en <em>orden</em>", "Reservas, calendario y pagos en un solo lugar."],
+        "venue": "Salón Cóndor de Cristal",
+        "dashboardCaption": ["Panel", "Todo tu negocio<br>de un <em>vistazo</em>", "Salones, solicitudes y pagos por revisar."],
+        "approveCaption": ["Solicitudes", "Apruebas con<br>un <em>toque</em>", "El cliente recibe el aviso al instante."],
+        "calendarCaption": ["Calendario", "Sin fechas<br><em>cruzadas</em>", "Lo reservado se bloquea solo."],
+        "earningsCaption": ["Ganancias", "Cuánto ganaste,<br><em>mes a mes</em>", "Por salón y por forma de pago."]
+      },
+      "shots": {
+        "hook": {
+          "prompt": "Inside a large empty event hall in El Alto, Bolivia, with colorful neo-Andean decor, mirrored panels and LED ceiling lights switched off, chairs stacked against the wall. A Bolivian man in his fifties, the owner of the hall, wearing a vest, sits alone at a table flipping through a paper notebook full of crossed-out dates, a phone ringing next to him, stressed. Dim daylight, slow push-in.",
+          "caption": ["Dueños de salones", "¿Las reservas<br>todavía en el<br><em>cuaderno</em>?", ""]
+        },
+        "payoff": {
+          "prompt": "Same event hall in El Alto, Bolivia, at night, fully lit with colorful LED ceiling lights, tables set for a wedding and blurred guests dancing in the background. The same owner in a vest stands proudly near the entrance, smiling, holding a smartphone at chest height with the screen facing him. Gentle slow motion.",
+          "caption": ["Dueños de salones", "Salón lleno,<br>todo <em>en orden</em>", ""]
+        }
+      },
+      "outro": { "title": "Para tu<br><em>salón de eventos</em>", "offer": "Publica tu salón gratis", "fine": "Gratis durante el lanzamiento" }
+    }
+  }
+}
